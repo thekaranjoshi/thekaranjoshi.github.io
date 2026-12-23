@@ -130,7 +130,7 @@ export const projects: Project[] = [
     kind: "Personal",
     tag: "Final-year project · built without AI",
     blurb:
-      "A marketplace-style e-commerce app, designed and developed on my own over about six months.",
+      "A marketplace-style e-commerce app, designed and developed on my own in my final semester, January to April 2021.",
     points: [
       "Separate customer, seller and admin panels",
       "MongoDB database design",
