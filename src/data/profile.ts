@@ -47,7 +47,7 @@ export type Project = {
   points: string[];
   tech: string[];
   image?: { src: string; alt: string };
-  visual?: "pipeline" | "schema" | "panels";
+  visual?: "pipeline";
   live?: string;
   code?: string;
   note?: string;
@@ -79,7 +79,7 @@ export const projects: Project[] = [
     kind: "Professional",
     tag: "Email campaign platform · Optimoz",
     blurb:
-      "Took over the backend two weeks in and delivered frontend and backend functionality within about a month.",
+      "Built the frontend from scratch, took over a basic CRUD backend and wrote the product-specific APIs.",
     points: [
       "Templates, contact groups, email providers and campaign modules",
       "One-time and recurring campaigns: daily, weekly or monthly",
@@ -91,22 +91,22 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "mehtaji",
-    title: "Mehtaji Namkeen",
+    slug: "joshiji",
+    title: "Joshiji Namkeen",
     kind: "Personal",
-    tag: "Website concept · Live",
+    tag: "Shop website sample · Live",
     blurb:
-      "Spotted a popular farsan shop with little online presence, then designed, built and pitched this single-page site to them.",
+      "A single-page website for a small food shop. It began as a concept I pitched to a local farsan shop and is shown here under a sample brand.",
     points: [
-      "Product showcase, shop story and map location",
-      "One-tap WhatsApp ordering",
+      "Menu in clear categories with a Sunday specials section",
+      "One-tap WhatsApp, call and map links",
       "Responsive, hand-crafted and hosted on GitHub Pages",
     ],
     tech: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
-    image: { src: "/projects/mehtaji.webp", alt: "Mehtaji Namkeen website hero section" },
+    image: { src: "/projects/joshiji.webp", alt: "Joshiji Namkeen sample website home section" },
     live: "https://thekaranjoshi.github.io/mehtaji-namkeen/",
     code: "https://github.com/thekaranjoshi/mehtaji-namkeen",
-    note: "A self-initiated concept, not a paid client project.",
+    note: "A sample brand, not a real shop or a paid client project.",
   },
   {
     slug: "library",
@@ -118,26 +118,47 @@ export const projects: Project[] = [
     points: [
       "Code-first data model with Entity Framework Core and PostgreSQL",
       "Automatic late-fine calculation and soft delete",
-      "48 xUnit tests",
+      "48 xUnit tests, run automatically on GitHub",
     ],
     tech: [".NET 8", "C#", "Blazor", "EF Core", "PostgreSQL", "xUnit"],
-    visual: "schema",
+    image: { src: "/projects/library.webp", alt: "Library Management System dashboard" },
     code: "https://github.com/thekaranjoshi/LibraryManagementSystem",
   },
   {
-    slug: "educart",
-    title: "Educart",
+    slug: "edukart",
+    title: "EduKart",
     kind: "Personal",
-    tag: "Final-year project · built without AI",
+    tag: "Final-year project · originally built without AI",
     blurb:
-      "A marketplace-style e-commerce app, designed and developed on my own in my final semester, January to April 2021.",
+      "An e-commerce app I designed and developed on my own in my final semester, January to April 2021.",
     points: [
-      "Separate customer, seller and admin panels",
-      "MongoDB database design",
-      "Software requirements specification and documentation",
+      "Shop and admin panels, with cart, checkout and product search",
+      "MongoDB database design and software requirements specification",
+      "Updated in 2026 with AI help: security fixes and current React and Node",
     ],
     tech: ["React", "Node.js", "Express", "MongoDB"],
-    visual: "panels",
+    image: { src: "/projects/edukart.webp", alt: "EduKart store home page" },
+    live: "https://thekaranjoshi.github.io/edukart/",
+    code: "https://github.com/thekaranjoshi/edukart",
+    note: "The demo runs in your browser with sample data.",
+  },
+  {
+    slug: "edumato",
+    title: "Edumato",
+    kind: "Personal",
+    tag: "Course project · 2020",
+    blurb:
+      "A restaurant finder and table booking app, built by following a course during my Edureka internship and submitted as my 7th-semester project.",
+    points: [
+      "Search by city and filter by cuisine and cost",
+      "Restaurant details, table booking and booking list",
+      "Updated in 2026 with AI help: security fixes and current React and Node",
+    ],
+    tech: ["React", "Node.js", "Express", "MongoDB"],
+    image: { src: "/projects/edumato.webp", alt: "Edumato home page" },
+    live: "https://thekaranjoshi.github.io/edumato/",
+    code: "https://github.com/thekaranjoshi/edumato",
+    note: "The demo runs in your browser with sample data.",
   },
 ];
 
@@ -158,7 +179,7 @@ export const experience = [
     role: "Software Engineer",
     period: "Jun 2023 — Apr 2026",
     points: [
-      "Owned frontend and backend delivery of KeenMail, an email campaign platform.",
+      "Built the frontend of KeenMail, an email campaign platform, from scratch, and wrote its product-specific backend APIs.",
       "Built interfaces and reusable components for SuperHIT IIS, a US immunisation information system using HL7/FHIR.",
       "Authored Cypress UI and Java backend test suites used for regression checks and CI/CD.",
       "Helped reduce OpenHIT's total build size by about 8.3%.",

@@ -8,48 +8,20 @@ import Section from "./Section";
 
 const filters = ["All", "Client", "Professional", "Personal"] as const;
 
-function Visual({ type }: { type: NonNullable<Project["visual"]> }) {
-  if (type === "pipeline") {
-    return (
-      <div className="flex w-full flex-col items-center gap-3 p-6 font-mono text-xs" role="img" aria-label="Campaign flow: template, contacts, schedule, send, then retry failed sends">
-        <ol className="flex flex-wrap justify-center gap-2">
-          {["Template", "Contacts", "Schedule", "Send"].map((step, i) => (
-            <li key={step} className="node" style={{ animationDelay: `${i * 0.6}s` }}>{step}</li>
-          ))}
-        </ol>
-        <span className="text-muted">↓ status logged</span>
-        <div className="flex flex-wrap items-center justify-center gap-2">
-          <span className="node" style={{ animationDelay: "2.4s" }}>Failed?</span>
-          <span className="spin text-lg text-accent-ink">↻</span>
-          <span className="node" style={{ animationDelay: "3s" }}>Retry every 3–5 min</span>
-        </div>
-      </div>
-    );
-  }
-  if (type === "schema") {
-    return (
-      <div className="w-full p-6 font-mono text-xs" role="img" aria-label="Members borrow books through loans, which can raise fines. 48 tests.">
-        <div className="flex items-center justify-center gap-2">
-          <span className="node">Member</span><span className="text-muted">─&lt;</span>
-          <span className="node">Loan</span><span className="text-muted">&gt;─</span>
-          <span className="node">Book</span>
-        </div>
-        <div className="mt-2 text-center text-muted">│</div>
-        <div className="mt-2 text-center"><span className="node">Fine</span></div>
-        <p className="mt-5 text-center text-accent-ink">✓ 48 xUnit tests</p>
-      </div>
-    );
-  }
+function Pipeline() {
   return (
-    <div className="grid w-full grid-cols-3 gap-2 p-6 font-mono text-xs" role="img" aria-label="Three panels: customer, seller and admin">
-      {["Customer", "Seller", "Admin"].map((name) => (
-        <div key={name} className="rounded-xl border border-line bg-surface p-3">
-          <p className="mb-3 text-center">{name}</p>
-          <i className="block h-1.5 rounded bg-accent/70" />
-          <i className="mt-2 block h-1.5 w-3/4 rounded bg-surface-2" />
-          <i className="mt-2 block h-1.5 w-1/2 rounded bg-surface-2" />
-        </div>
-      ))}
+    <div className="flex w-full flex-col items-center gap-3 p-6 font-mono text-xs" role="img" aria-label="Campaign flow: template, contacts, schedule, send, then retry failed sends">
+      <ol className="flex flex-wrap justify-center gap-2">
+        {["Template", "Contacts", "Schedule", "Send"].map((step, i) => (
+          <li key={step} className="node" style={{ animationDelay: `${i * 0.6}s` }}>{step}</li>
+        ))}
+      </ol>
+      <span className="text-muted">↓ status logged</span>
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <span className="node" style={{ animationDelay: "2.4s" }}>Failed?</span>
+        <span className="spin text-lg text-accent-ink">↻</span>
+        <span className="node" style={{ animationDelay: "3s" }}>Retry every 3–5 min</span>
+      </div>
     </div>
   );
 }
@@ -75,7 +47,7 @@ function Card({ p, wide }: { p: Project; wide: boolean }) {
             />
           </div>
         ) : (
-          p.visual && <Visual type={p.visual} />
+          p.visual && <Pipeline />
         )}
       </div>
       <div className="flex flex-1 flex-col p-6 sm:p-7">
