@@ -118,7 +118,7 @@ export const projects: Project[] = [
     points: [
       "Code-first data model with Entity Framework Core and PostgreSQL",
       "Automatic late-fine calculation and soft delete",
-      "48 xUnit tests, run automatically on GitHub",
+      "55 xUnit tests, run automatically on GitHub",
     ],
     tech: [".NET 8", "C#", "Blazor", "EF Core", "PostgreSQL", "xUnit"],
     image: { src: "/projects/library.webp", alt: "Library Management System dashboard" },
