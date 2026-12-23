@@ -104,8 +104,8 @@ export const projects: Project[] = [
     ],
     tech: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
     image: { src: "/projects/joshiji.webp", alt: "Joshiji Namkeen sample website home section" },
-    live: "https://thekaranjoshi.github.io/mehtaji-namkeen/",
-    code: "https://github.com/thekaranjoshi/mehtaji-namkeen",
+    live: "https://thekaranjoshi.github.io/joshiji-namkeen/",
+    code: "https://github.com/thekaranjoshi/joshiji-namkeen",
     note: "A sample brand, not a real shop or a paid client project.",
   },
   {
