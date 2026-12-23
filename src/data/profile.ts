@@ -155,7 +155,7 @@ export const experience = [
   },
   {
     company: "Optimoz Engineering",
-    role: "Full-Stack Web Developer",
+    role: "Software Engineer",
     period: "Jun 2023 — Apr 2026",
     points: [
       "Owned frontend and backend delivery of KeenMail, an email campaign platform.",
