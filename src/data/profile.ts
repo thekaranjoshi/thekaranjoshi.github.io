@@ -64,13 +64,14 @@ export const projects: Project[] = [
       "Replaced phone calls, WhatsApp messages and paper registers with one ordering system for a real business and its regular customers.",
     points: [
       "Customer, employee and admin portals with role-based access",
-      "Catalogue, cart, order history, order chat and Ordered → Packed → Dispatched tracking",
+      "Catalogue, cart, order history, order chat and five-step tracking from Ordered to Delivered",
       "Requirements, stack, testing, hosting and support handled by me",
     ],
     tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "shadcn/ui", "Supabase", "Vercel"],
     image: { src: "/projects/orderly-hub.webp", alt: "Orderly Hub landing page" },
     live: "https://orderly-hub-rho.vercel.app/",
-    note: "Built AI-assisted (Lovable + Codex), reviewed and tested by me. Demo logins are shown on the page. Source is private.",
+    code: "https://github.com/thekaranjoshi/orderly-hub",
+    note: "Built AI-assisted (Lovable + Codex), reviewed and tested by me. Demo logins are shown on the page. Sample data resets every night.",
     featured: true,
   },
   {
