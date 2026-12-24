@@ -122,7 +122,9 @@ export const projects: Project[] = [
     ],
     tech: [".NET 8", "C#", "Blazor", "EF Core", "PostgreSQL", "xUnit"],
     image: { src: "/projects/library.webp", alt: "Library Management System dashboard" },
+    live: "https://library-management-demo-yzsj.onrender.com/",
     code: "https://github.com/thekaranjoshi/LibraryManagementSystem",
+    note: "Demo sign-in: librarian / library@123. Sample data resets every night.",
   },
   {
     slug: "edukart",
