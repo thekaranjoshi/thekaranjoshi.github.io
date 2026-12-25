@@ -65,7 +65,7 @@ export const projects: Project[] = [
     points: [
       "Customer, employee and admin portals with role-based access",
       "Catalogue, cart, order history, order chat and five-step tracking from Ordered to Delivered",
-      "Requirements, stack, testing, hosting and support handled by me",
+      "Development, testing, hosting and support handled by me",
     ],
     tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "shadcn/ui", "Supabase", "Vercel"],
     image: { src: "/projects/orderly-hub.webp", alt: "Orderly Hub landing page" },
