@@ -163,6 +163,24 @@ export const projects: Project[] = [
     code: "https://github.com/thekaranjoshi/edumato",
     note: "The demo runs in your browser with sample data.",
   },
+  {
+    slug: "kj-computers",
+    title: "KJ Computer Services",
+    kind: "Personal",
+    tag: "Shop website sample · Live",
+    blurb:
+      "A single-page website for a computer sales and repair shop, in English and Gujarati. It began as a concept for a local shop and is shown here under a sample brand.",
+    points: [
+      "Product filters and one-tap price enquiries on WhatsApp",
+      "A short form that opens a ready-to-send WhatsApp message",
+      "No framework, responsive and hosted on GitHub Pages",
+    ],
+    tech: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+    image: { src: "/projects/kj-computers.webp", alt: "KJ Computer Services sample website home section" },
+    live: "https://thekaranjoshi.github.io/kj-computer-services/",
+    code: "https://github.com/thekaranjoshi/kj-computer-services",
+    note: "A sample brand, not a real shop or a paid client project.",
+  },
 ];
 
 export const experience = [
