@@ -66,12 +66,13 @@ export const projects: Project[] = [
       "Customer, employee and admin portals with role-based access",
       "Catalogue, cart, order history, order chat and five-step tracking from Ordered to Delivered",
       "Development, testing, hosting and support handled by me",
+      "39 automated tests, including the database access rules, run on GitHub",
     ],
-    tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "shadcn/ui", "Supabase", "Vercel"],
+    tech: ["React", "Vite", "TypeScript", "Tailwind CSS", "shadcn/ui", "Supabase", "Vercel", "Vitest"],
     image: { src: "/projects/orderly-hub.webp", alt: "Orderly Hub landing page" },
     live: "https://orderly-hub-rho.vercel.app/",
     code: "https://github.com/thekaranjoshi/orderly-hub",
-    note: "Built AI-assisted (Lovable + Codex), reviewed and tested by me. Demo logins are shown on the page. Sample data resets every night.",
+    note: "Built AI-assisted (Lovable, Codex, Claude), reviewed and tested by me. Demo logins are shown on the page. Sample data resets every night.",
     featured: true,
   },
   {
@@ -131,7 +132,7 @@ export const projects: Project[] = [
     slug: "edukart",
     title: "EduKart",
     kind: "Personal",
-    tag: "Final-year project · originally built without AI",
+    tag: "Final-year project, graded A · originally built without AI",
     blurb:
       "An e-commerce app I designed and developed on my own in my final semester, January to April 2021.",
     points: [

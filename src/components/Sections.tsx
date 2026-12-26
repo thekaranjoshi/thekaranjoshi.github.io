@@ -76,6 +76,7 @@ export function About() {
           <p className="font-mono text-xs text-accent-ink">Education · 2017 — 2021</p>
           <h3 className="mt-2 text-lg font-semibold">B.Tech in Computer Engineering</h3>
           <p className="text-sm text-muted">U.V. Patel College of Engineering, Ganpat University · CGPA 7.57</p>
+          <p className="mt-2 text-sm text-muted">Major project graded A. Coursework included data structures, algorithms, databases, operating systems, computer networks, software engineering, cloud computing and machine learning.</p>
         </div>
 
         <div data-reveal className="card spotlight p-6">
