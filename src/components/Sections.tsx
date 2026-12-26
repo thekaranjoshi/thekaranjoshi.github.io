@@ -90,7 +90,6 @@ export function About() {
         <div data-reveal className="card spotlight p-6">
           <p className="font-mono text-xs text-accent-ink">Recognition &amp; community</p>
           <ul className="bullets mt-3 space-y-1.5 text-sm">
-            <li>₹40,000 award for clearing an internal TCS examination</li>
             <li>Recognised for contributing to OpenHIT performance work at Optimoz</li>
             <li>BAPS volunteer and Yuva Karyakar, including seva at the Pramukh Swami Maharaj Shatabdi Mahotsav</li>
           </ul>
