@@ -209,12 +209,11 @@ export const experience = [
   },
   {
     company: "Tata Consultancy Services",
-    role: "System Engineer · SAP ABAP",
+    role: "Assistant System Engineer · SAP ABAP",
     period: "Jul 2021 — Sep 2022",
     points: [
       "Resolved client-reported billing, program and production-support issues.",
       "Built and enhanced ABAP reports using ALV and BAPIs.",
-      "Promoted from Assistant System Engineer after one year.",
     ],
     tech: ["SAP ABAP", "ALV", "BAPI"],
   },
